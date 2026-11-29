@@ -14,6 +14,8 @@ source: framework/methods/second-order-reflection.md
 sourceUpdated: "2026-11-27"
 ---
 
+[Companion commentary (PDF in Chinese)](https://sl-knowledge.github.io/knowledge-site/framework/methods/second-order-reflection-commentary-zh.pdf). The commentary follows the earlier v0.3 draft. Section 2 below contains the revised language examples.
+
 ## Overview
 
 We often judge others by our own standards and rarely make those standards the subject of inquiry. When someone finds another way of saying something convoluted, it may genuinely be hard to follow. Or the listener may simply be used to organising language differently. To tell which is happening, we first need to say how we made the judgement.
