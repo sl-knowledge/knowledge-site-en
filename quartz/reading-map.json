@@ -206,6 +206,21 @@
       ]
     },
     {
+      "id": "science",
+      "title": "Popular Science",
+      "slug": "science/index",
+      "description": "Scientific explanations of everyday questions.",
+      "groups": [
+        {
+          "id": "health",
+          "title": "Health and the Human Body",
+          "slugs": [
+            "science/why-weight-loss-slows-down"
+          ]
+        }
+      ]
+    },
+    {
       "id": "book",
       "title": "Reading the Drafts",
       "slug": "framework/book/index",
@@ -243,6 +258,13 @@
     }
   ],
   "articles": {
+    "science/why-weight-loss-slows-down": {
+      "section": "science",
+      "group": "health",
+      "role": "Popular science on weight and energy balance",
+      "bookReference": "Feedback and dynamic systems",
+      "readings": []
+    },
     "framework/methods/research-architecture": {
       "section": "theory",
       "group": "architecture",
@@ -837,6 +859,7 @@
     }
   },
   "titles": {
+    "science/why-weight-loss-slows-down": "Why Doesn’t Weight Keep Falling When You Eat Less and Move More?",
     "framework/methods/research-architecture": "The Overall Architecture of Open-World Research: Representation, Reasoning, Action and Revision",
     "framework/methods/canonical-vocabulary": "Canonical Vocabulary, Symbols and Knowledge Levels",
     "framework/methods/cf-grammar": "CF Grammar: From Constraint Diagnosis to a Testable Research Representation",
