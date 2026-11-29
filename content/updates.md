@@ -2,18 +2,24 @@
 title: "Site Update Log"
 description: "Records site versions, release dates, additions and important revisions, and their effect on reading and citation."
 author: SL
-version: "1.31.0"
+version: "1.32.0"
 created: "2026-11-02"
-updated: "2026-11-27"
+updated: "2026-11-28"
 published: "2026-11-02"
 publish: true
 kind: release
 lang: en
 source: updates.md
-sourceUpdated: "2026-11-27"
+sourceUpdated: "2026-11-28"
 ---
 
 A site version records a batch of public content and reading-structure changes; every article keeps its own version and update date.
+
+<a id="v0-40-0"></a>
+
+## v0.40.0 · 2026-11-28
+
+Published [An Explanation of Last Resort: A Mechanism in Belief Frameworks](./applications/explanation-of-last-resort.md) v0.1 in both languages, under Belief, practice and personal choice in Theory Applications. The article discusses how the same way of attributing an outcome can help people recover from setbacks and make it harder to learn from counterevidence.
 
 <a id="v0-39-0"></a>
 

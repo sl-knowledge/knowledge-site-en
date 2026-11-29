@@ -2,15 +2,15 @@
 title: "Theory Applications"
 description: "Enter through companies, economic circulation, learning, language, cooperation, control and personal choice, separating domain frameworks, methods, cases and hypotheses still to be tested."
 author: SL
-version: "0.8.4"
+version: "0.8.5"
 created: "2026-11-02"
-updated: "2026-11-26"
+updated: "2026-11-28"
 published: "2026-11-02"
 publish: true
 kind: category
 lang: en
 source: applications/index.md
-sourceUpdated: "2026-11-26"
+sourceUpdated: "2026-11-28"
 ---
 
 Here theory and research methods are placed into concrete domains. Each domain separates the framework, the research procedure and the cases; while reading, check which concepts are invoked, which domain assumptions are added, and which results are still to be verified.
@@ -75,6 +75,8 @@ Design a representation in the learner’s edition, or use the activities and as
 ## Belief, practice and personal choice
 
 - [A Belief-Gated Practice Loop: A Generative Mechanism of Religion](./belief-gated-practice-loop.md): A candidate loop connecting multiple entry routes, practice structures, outcomes and attribution, with research propositions, a record card and a condensation map.
+
+- [An Explanation of Last Resort: A Mechanism in Belief Frameworks](./explanation-of-last-resort.md). Examines how a belief accommodates different outcomes, when this form of attribution helps people recover, and when it makes errors harder to correct.
 
 - [The Gap between Needs and Generative Capability: A Mechanism Framework for Support, Choice and Behaviour](./needs-and-generative-capability.md): Distinguishes needs, capability, support, buffers and perceived paths, with time-bound combinations, six research propositions and a path-analysis card.
 

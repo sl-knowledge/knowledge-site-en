@@ -199,6 +199,7 @@
           "slugs": [
             "framework/foundations/freedom-and-future-options",
             "applications/belief-gated-practice-loop",
+            "applications/explanation-of-last-resort",
             "applications/needs-and-generative-capability"
           ]
         }
@@ -679,6 +680,17 @@
         "framework/methods/from-question-to-mechanism"
       ]
     },
+    "applications/explanation-of-last-resort": {
+      "section": "applications",
+      "group": "personal",
+      "role": "Mechanism hypothesis",
+      "bookReference": "Attribution, recovery and error correction",
+      "readings": [
+        "applications/belief-gated-practice-loop",
+        "applications/needs-and-generative-capability",
+        "applications/investment-evidence-self-check"
+      ]
+    },
     "applications/needs-and-generative-capability": {
       "section": "applications",
       "group": "personal",
@@ -870,6 +882,7 @@
     "framework/methods/from-ethical-debate-to-argument-map": "From an Ethical Debate to a Map of Argumentative Disagreement: A Human–AI Research Case",
     "framework/methods/ethical-disagreement-map": "Where Does Ethical Disagreement Come From?",
     "applications/belief-gated-practice-loop": "A Belief-Gated Practice Loop: A Generative Mechanism of Religion",
+    "applications/explanation-of-last-resort": "An Explanation of Last Resort: A Mechanism in Belief Frameworks",
     "applications/needs-and-generative-capability": "The Gap between Needs and Generative Capability: A Mechanism Framework for Support, Choice and Behaviour",
     "framework/foundations/constraints-generation-and-human-value": "Constraints, Generation and Human Value",
     "philosophy/to-be-is-to-be-distinct": "To Be Is to Be Distinct: Existence, Distinction, Relation and Meaning",
