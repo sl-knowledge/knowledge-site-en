@@ -14,6 +14,8 @@ source: "science/why-weight-loss-slows-down.md"
 sourceUpdated: "2026-11-29"
 ---
 
+For a quick overview, start with the [reading guide](./why-weight-loss-slows-down-reading-guide.md).
+
 “I’ve been eating less and exercising every day. I lost three pounds the first week and another pound the second week. Then my weight stopped falling. Some days it even went up a pound.”
 
 Why does this happen? And if two people both lose five pounds (about 2.3 kilograms), have they lost the same thing?

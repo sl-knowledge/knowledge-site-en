@@ -2,7 +2,7 @@
 title: "Site Update Log"
 description: "Records site versions, release dates, additions and important revisions, and their effect on reading and citation."
 author: SL
-version: "1.33.0"
+version: "1.34.0"
 created: "2026-11-02"
 updated: "2026-11-29"
 published: "2026-11-02"
@@ -14,6 +14,12 @@ sourceUpdated: "2026-11-29"
 ---
 
 A site version records a batch of public content and reading-structure changes; every article keeps its own version and update date.
+
+<a id="v0-42-0"></a>
+
+## v0.42.0 · 2026-11-29
+
+Published the [weight-loss reading guide](./science/why-weight-loss-slows-down-reading-guide.md) in [Popular Science](./science/index.md) and linked to it from the full article in both languages.
 
 <a id="v0-41-0"></a>
 
