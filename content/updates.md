@@ -2,7 +2,7 @@
 title: "Site Update Log"
 description: "Records site versions, release dates, additions and important revisions, and their effect on reading and citation."
 author: SL
-version: "1.36.0"
+version: "1.37.0"
 created: "2026-11-02"
 updated: "2026-11-29"
 published: "2026-11-02"
@@ -14,6 +14,12 @@ sourceUpdated: "2026-11-29"
 ---
 
 A site version records a batch of public content and reading-structure changes; every article keeps its own version and update date.
+
+<a id="v0-45-0"></a>
+
+## v0.45.0 · 2026-11-29
+
+Published the [complete English companion commentary](./framework/methods/second-order-reflection-commentary-zh.md) for Second-Order Reflection, including the examples, table, checklist and appendix. Both editions are accessible through the language switch.
 
 <a id="v0-44-0"></a>
 

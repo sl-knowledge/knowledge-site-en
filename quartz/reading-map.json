@@ -98,7 +98,8 @@
           "title": "Argument and disagreement analysis",
           "slugs": [
             "framework/methods/ethical-disagreement-map",
-            "framework/methods/second-order-reflection"
+            "framework/methods/second-order-reflection",
+            "framework/methods/second-order-reflection-commentary-zh"
           ]
         },
         {
@@ -379,6 +380,15 @@
       "bookReference": "Part two: Representation and knowing",
       "readings": [
         "framework/methods/ethical-disagreement-map"
+      ]
+    },
+    "framework/methods/second-order-reflection-commentary-zh": {
+      "section": "methods",
+      "group": "argument-analysis",
+      "role": "Companion commentary on second-order reflection",
+      "bookReference": "Frameworks of judgement and reflection",
+      "readings": [
+        "framework/methods/second-order-reflection"
       ]
     },
     "framework/methods/before-deciding": {
@@ -876,6 +886,7 @@
     "framework/methods/cf-grammar": "CF Grammar: From Constraint Diagnosis to a Testable Research Representation",
     "framework/methods/stress-testing": "Stress Testing: Constraint Identification, Feedback and Recovery Windows",
     "framework/methods/second-order-reflection": "Second-Order Reflection: Treating a Framework as a Phenotype",
+    "framework/methods/second-order-reflection-commentary-zh": "Second-Order Reflection — Companion Commentary",
     "framework/methods/before-deciding": "Before Deciding: Seven Moves for Changing a Problem Representation",
     "framework/methods/originality-and-validation": "Originality Self-Check and Independent Validation Plan",
     "framework/methods/consistency-and-revision": "From Research Cards to Drafts: Consistency Audit and Revision Notes",

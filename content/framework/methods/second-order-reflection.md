@@ -14,7 +14,7 @@ source: framework/methods/second-order-reflection.md
 sourceUpdated: "2026-11-27"
 ---
 
-[Read the companion commentary (in Chinese)](https://sl-knowledge.github.io/knowledge-site/framework/methods/second-order-reflection-commentary-zh.html). The commentary follows the earlier v0.3 draft. Section 2 below contains the revised language examples.
+[Read the companion commentary](./second-order-reflection-commentary-zh.md). The commentary follows the earlier v0.3 draft. Section 2 below contains the revised language examples.
 
 ## Overview
 
