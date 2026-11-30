@@ -2,7 +2,7 @@
 title: "Site Update Log"
 description: "Records site versions, release dates, additions and important revisions, and their effect on reading and citation."
 author: SL
-version: "1.40.0"
+version: "1.41.0"
 created: "2026-11-02"
 updated: "2026-11-29"
 published: "2026-11-02"
@@ -14,6 +14,12 @@ sourceUpdated: "2026-11-29"
 ---
 
 A site version records a batch of public content and reading-structure changes; every article keeps its own version and update date.
+
+<a id="v0-49-0"></a>
+
+## v0.49.0 · 2026-11-29
+
+Published the [English edition of A Complete Model of Human Behaviour](./philosophy/index.md#human-behaviour-model). It includes the five articles, four chapter comparisons and the index to prior work. Each page links to its Chinese counterpart.
 
 <a id="v0-48-0"></a>
 

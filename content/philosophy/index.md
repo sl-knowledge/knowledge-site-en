@@ -2,7 +2,7 @@
 title: "Philosophical Reflections"
 description: "Reflections on the universe, structure formation, life, cognition and knowledge: the underlying questions that orient this research."
 author: "SL"
-version: "0.9"
+version: "0.10"
 created: "2026-11-10"
 updated: "2026-11-29"
 published: "2026-11-10"
@@ -34,18 +34,16 @@ These essays preserve the philosophical questions and perspectives underlying th
 
 ## A complete model of human behaviour
 
-The revised articles and their chapter comparisons are available in Chinese.
-
-- [How Human Behaviour Is Generated — Overview](https://sl-knowledge.github.io/knowledge-site/philosophy/human-behaviour-overview)
-  - [Index to the Chapter Comparisons](https://sl-knowledge.github.io/knowledge-site/philosophy/human-behaviour-overview-prior-work)
-- [Frameworks — How Purposes Are Ordered](https://sl-knowledge.github.io/knowledge-site/philosophy/framework-ordering-purposes)
-  - [Frameworks — Comparison with Prior Work](https://sl-knowledge.github.io/knowledge-site/philosophy/framework-ordering-purposes-prior-work)
-- [Human Purposes — Types and How They Arise](https://sl-knowledge.github.io/knowledge-site/philosophy/human-purposes)
-  - [Human Purposes — Comparison with Prior Work](https://sl-knowledge.github.io/knowledge-site/philosophy/human-purposes-prior-work)
-- [Activity — How Purposes Become Actions](https://sl-knowledge.github.io/knowledge-site/philosophy/activity-and-purpose)
-  - [Activity — Comparison with Prior Work](https://sl-knowledge.github.io/knowledge-site/philosophy/activity-and-purpose-prior-work)
-- [Feedback, Emotion and Habit — How Behaviour Persists and Changes](https://sl-knowledge.github.io/knowledge-site/philosophy/feedback-emotion-and-habit)
-  - [Feedback, Emotion and Habit — Comparison with Prior Work](https://sl-knowledge.github.io/knowledge-site/philosophy/feedback-emotion-and-habit-prior-work)
+- [How Human Behaviour Is Generated — Overview](./human-behaviour-overview.md) v0.4
+  - [Index to the Chapter Comparisons](./human-behaviour-overview-prior-work.md) v0.2
+- [Frameworks — How Purposes Are Ordered](./framework-ordering-purposes.md) v0.4
+  - [Frameworks — Comparison with Prior Work](./framework-ordering-purposes-prior-work.md) v0.3
+- [Human Purposes — Types and How They Arise](./human-purposes.md) v0.9
+  - [Human Purposes — Comparison with Prior Work](./human-purposes-prior-work.md) v0.3
+- [Activity — How Purposes Take Shape in Behaviour](./activity-and-purpose.md) v0.7
+  - [Activity — Comparison with Prior Work](./activity-and-purpose-prior-work.md) v0.3
+- [Feedback, Emotion and Habit — How Behaviour Persists and Changes](./feedback-emotion-and-habit.md) v0.5
+  - [Feedback, Emotion and Habit — Comparison with Prior Work](./feedback-emotion-and-habit-prior-work.md) v0.3
 
 ## Related philosophical topics
 

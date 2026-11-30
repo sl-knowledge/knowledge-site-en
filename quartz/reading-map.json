@@ -19,6 +19,22 @@
             "philosophy/cosmic-awakening-guide-earlier-paths",
             "philosophy/information-expansion-and-condensation"
           ]
+        },
+        {
+          "id": "human-behaviour-model",
+          "title": "A complete model of human behaviour",
+          "slugs": [
+            "philosophy/human-behaviour-overview",
+            "philosophy/human-behaviour-overview-prior-work",
+            "philosophy/framework-ordering-purposes",
+            "philosophy/framework-ordering-purposes-prior-work",
+            "philosophy/human-purposes",
+            "philosophy/human-purposes-prior-work",
+            "philosophy/activity-and-purpose",
+            "philosophy/activity-and-purpose-prior-work",
+            "philosophy/feedback-emotion-and-habit",
+            "philosophy/feedback-emotion-and-habit-prior-work"
+          ]
         }
       ]
     },
@@ -260,6 +276,115 @@
     }
   ],
   "articles": {
+    "philosophy/human-behaviour-overview": {
+      "section": "philosophy",
+      "group": "human-behaviour-model",
+      "role": "Series overview",
+      "bookReference": "A Complete Model of Human Behaviour",
+      "readings": [
+        "philosophy/human-behaviour-overview-prior-work",
+        "philosophy/framework-ordering-purposes",
+        "philosophy/human-purposes",
+        "philosophy/activity-and-purpose",
+        "philosophy/feedback-emotion-and-habit"
+      ]
+    },
+    "philosophy/human-behaviour-overview-prior-work": {
+      "section": "philosophy",
+      "group": "human-behaviour-model",
+      "role": "Index to the chapter comparisons",
+      "bookReference": "A Complete Model of Human Behaviour",
+      "readings": [
+        "philosophy/human-behaviour-overview",
+        "philosophy/framework-ordering-purposes-prior-work",
+        "philosophy/human-purposes-prior-work",
+        "philosophy/activity-and-purpose-prior-work",
+        "philosophy/feedback-emotion-and-habit-prior-work"
+      ]
+    },
+    "philosophy/framework-ordering-purposes": {
+      "section": "philosophy",
+      "group": "human-behaviour-model",
+      "role": "Frameworks",
+      "bookReference": "A Complete Model of Human Behaviour",
+      "readings": [
+        "philosophy/framework-ordering-purposes-prior-work",
+        "philosophy/human-behaviour-overview",
+        "philosophy/human-purposes"
+      ]
+    },
+    "philosophy/framework-ordering-purposes-prior-work": {
+      "section": "philosophy",
+      "group": "human-behaviour-model",
+      "role": "Frameworks comparison",
+      "bookReference": "A Complete Model of Human Behaviour",
+      "readings": [
+        "philosophy/framework-ordering-purposes",
+        "philosophy/human-behaviour-overview-prior-work"
+      ]
+    },
+    "philosophy/human-purposes": {
+      "section": "philosophy",
+      "group": "human-behaviour-model",
+      "role": "Purposes",
+      "bookReference": "A Complete Model of Human Behaviour",
+      "readings": [
+        "philosophy/human-purposes-prior-work",
+        "philosophy/human-behaviour-overview",
+        "philosophy/activity-and-purpose"
+      ]
+    },
+    "philosophy/human-purposes-prior-work": {
+      "section": "philosophy",
+      "group": "human-behaviour-model",
+      "role": "Purposes comparison",
+      "bookReference": "A Complete Model of Human Behaviour",
+      "readings": [
+        "philosophy/human-purposes",
+        "philosophy/human-behaviour-overview-prior-work"
+      ]
+    },
+    "philosophy/activity-and-purpose": {
+      "section": "philosophy",
+      "group": "human-behaviour-model",
+      "role": "Activity and intensity",
+      "bookReference": "A Complete Model of Human Behaviour",
+      "readings": [
+        "philosophy/activity-and-purpose-prior-work",
+        "philosophy/human-behaviour-overview",
+        "philosophy/feedback-emotion-and-habit"
+      ]
+    },
+    "philosophy/activity-and-purpose-prior-work": {
+      "section": "philosophy",
+      "group": "human-behaviour-model",
+      "role": "Activity comparison",
+      "bookReference": "A Complete Model of Human Behaviour",
+      "readings": [
+        "philosophy/activity-and-purpose",
+        "philosophy/human-behaviour-overview-prior-work"
+      ]
+    },
+    "philosophy/feedback-emotion-and-habit": {
+      "section": "philosophy",
+      "group": "human-behaviour-model",
+      "role": "Feedback, emotion and habit",
+      "bookReference": "A Complete Model of Human Behaviour",
+      "readings": [
+        "philosophy/feedback-emotion-and-habit-prior-work",
+        "philosophy/human-behaviour-overview"
+      ]
+    },
+    "philosophy/feedback-emotion-and-habit-prior-work": {
+      "section": "philosophy",
+      "group": "human-behaviour-model",
+      "role": "Feedback comparison",
+      "bookReference": "A Complete Model of Human Behaviour",
+      "readings": [
+        "philosophy/feedback-emotion-and-habit",
+        "philosophy/human-behaviour-overview-prior-work"
+      ]
+    },
     "science/why-weight-loss-slows-down": {
       "section": "science",
       "group": "health",
@@ -879,6 +1004,16 @@
     }
   },
   "titles": {
+    "philosophy/human-behaviour-overview": "How Human Behaviour Is Generated — Overview",
+    "philosophy/human-behaviour-overview-prior-work": "How Human Behaviour Is Generated — Index to Prior Work",
+    "philosophy/framework-ordering-purposes": "Frameworks — How Purposes Are Ordered",
+    "philosophy/framework-ordering-purposes-prior-work": "Frameworks — Comparison with Prior Work",
+    "philosophy/human-purposes": "Human Purposes — Types and How They Arise",
+    "philosophy/human-purposes-prior-work": "Human Purposes — Comparison with Prior Work",
+    "philosophy/activity-and-purpose": "Activity — How Purposes Take Shape in Behaviour",
+    "philosophy/activity-and-purpose-prior-work": "Activity — Comparison with Prior Work",
+    "philosophy/feedback-emotion-and-habit": "Feedback, Emotion and Habit — How Behaviour Persists and Changes",
+    "philosophy/feedback-emotion-and-habit-prior-work": "Feedback, Emotion and Habit — Comparison with Prior Work",
     "science/why-weight-loss-slows-down": "Why Doesn’t Weight Keep Falling When You Eat Less and Move More?",
     "science/why-weight-loss-slows-down-reading-guide": "Why Weight Loss Slows Down — A Reading Guide",
     "framework/methods/research-architecture": "The Overall Architecture of Open-World Research: Representation, Reasoning, Action and Revision",
