@@ -2,7 +2,7 @@
 title: "Site Update Log"
 description: "Records site versions, release dates, additions and important revisions, and their effect on reading and citation."
 author: SL
-version: "1.39.0"
+version: "1.40.0"
 created: "2026-11-02"
 updated: "2026-11-29"
 published: "2026-11-02"
@@ -14,6 +14,12 @@ sourceUpdated: "2026-11-29"
 ---
 
 A site version records a batch of public content and reading-structure changes; every article keeps its own version and update date.
+
+<a id="v0-48-0"></a>
+
+## v0.48.0 · 2026-11-29
+
+Revised the five articles and four chapter-by-chapter comparisons in the [Chinese human behaviour series](https://sl-knowledge.github.io/knowledge-site/philosophy/#human-behaviour-model). The previous general comparison now links to the four chapter comparisons. The article on purposes includes a new appendix on testing predictions.
 
 <a id="v0-47-0"></a>
 

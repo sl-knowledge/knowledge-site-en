@@ -2,7 +2,7 @@
 title: "Philosophical Reflections"
 description: "Reflections on the universe, structure formation, life, cognition and knowledge: the underlying questions that orient this research."
 author: "SL"
-version: "0.8"
+version: "0.9"
 created: "2026-11-10"
 updated: "2026-11-29"
 published: "2026-11-10"
@@ -34,7 +34,7 @@ These essays preserve the philosophical questions and perspectives underlying th
 
 ## A complete model of human behaviour
 
-[Read the series and its comparisons with prior work in Chinese](https://sl-knowledge.github.io/knowledge-site/philosophy/#human-behaviour-model).
+[Read the revised articles and chapter-by-chapter comparisons in Chinese](https://sl-knowledge.github.io/knowledge-site/philosophy/#human-behaviour-model).
 
 ## Related philosophical topics
 
