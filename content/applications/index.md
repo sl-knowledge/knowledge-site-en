@@ -72,11 +72,9 @@ Design a representation in the learner’s edition, or use the activities and as
 
 <a id="personal"></a>
 
-## Belief, practice and personal choice
+## Support and personal choice
 
-- [A Belief-Gated Practice Loop: A Generative Mechanism of Religion](./belief-gated-practice-loop.md): A candidate loop connecting multiple entry routes, practice structures, outcomes and attribution, with research propositions, a record card and a condensation map.
 
-- [An Explanation of Last Resort: A Mechanism in Belief Frameworks](./explanation-of-last-resort.md). Examines how a belief accommodates different outcomes, when this form of attribution helps people recover, and when it makes errors harder to correct.
 
 - [The Gap between Needs and Generative Capability: A Mechanism Framework for Support, Choice and Behaviour](./needs-and-generative-capability.md): Distinguishes needs, capability, support, buffers and perceived paths, with time-bound combinations, six research propositions and a path-analysis card.
 

@@ -2,18 +2,24 @@
 title: "Site Update Log"
 description: "Records site versions, release dates, additions and important revisions, and their effect on reading and citation."
 author: SL
-version: "1.41.0"
+version: "1.42.0"
 created: "2026-11-02"
-updated: "2026-11-29"
+updated: "2026-11-30"
 published: "2026-11-02"
 publish: true
 kind: release
 lang: en
 source: updates.md
-sourceUpdated: "2026-11-29"
+sourceUpdated: "2026-11-30"
 ---
 
 A site version records a batch of public content and reading-structure changes; every article keeps its own version and update date.
+
+<a id="v0-50-0"></a>
+
+## v0.50.0 · 2026-11-30
+
+Updated reading directories and related-article links across both editions.
 
 <a id="v0-49-0"></a>
 
@@ -69,12 +75,6 @@ Published the [weight-loss reading guide](./science/why-weight-loss-slows-down-r
 
 Opened [Popular Science](./science/index.md) and published [Why Doesn’t Weight Keep Falling When You Eat Less and Move More?](./science/why-weight-loss-slows-down.md) v0.2 in Chinese and English.
 
-<a id="v0-40-0"></a>
-
-## v0.40.0 · 2026-11-28
-
-Published [An Explanation of Last Resort: A Mechanism in Belief Frameworks](./applications/explanation-of-last-resort.md) v0.1 in both languages, under Belief, practice and personal choice in Theory Applications. The article discusses how the same way of attributing an outcome can help people recover from setbacks and make it harder to learn from counterevidence.
-
 <a id="v0-39-0"></a>
 
 ## v0.39.0 · 2026-11-27
@@ -111,29 +111,11 @@ Published [Lesson 2: How Can We Use Numbers to Compare Information?](./learning/
 
 Added [Introduction to Large Language Models](./learning/llm-introduction/index.md) and published Lesson 1 on information representation (v0.2) in both learner’s and teacher’s editions, in Chinese and English. The teacher’s edition links to the site articles on the framework-driven learning cycle and cognitive disequilibrium.
 
-<a id="v0-35-1"></a>
-
-## v0.35.1 · 2026-11-26
-
-Restored the original title of [A Belief-Gated Practice Loop](./applications/belief-gated-practice-loop.md) in both editions.
-
-<a id="v0-35-0"></a>
-
-## v0.35.0 · 2026-11-26
-
-Restored [A Belief-Gated Practice Loop](./applications/belief-gated-practice-loop.md) v0.2 and [From a Concrete Question to a Generative Mechanism: A Human–AI Research Process](./framework/methods/from-question-to-mechanism.md) v0.1.2. Both editions restore the section entries, related links and language switches. *The Gap between Needs and Generative Capability* is now v0.2.2 and again includes its comparison with the practice loop and the associated reference.
-
 <a id="v0-34-0"></a>
 
 ## v0.34.0 · 2026-11-25
 
 Added a dedicated English social-sharing image to the English edition and changed its Open Graph and Twitter image metadata to a new filename. The Chinese edition continues to use its Chinese sharing image. The new English image URL also avoids reuse of Telegram's cache for the earlier image file.
-
-<a id="v0-33-0"></a>
-
-## v0.33.0 · 2026-11-23
-
-At the author's decision, two research materials concerning belief and religious participation were returned to internal storage in both editions. Their public texts, index entries, article relations and language switches were removed. *The Gap between Needs and Generative Capability* is now v0.2.1, with the section and reference directly connected to those internal materials removed; its claims about need coverage, capability, support, buffers and path choice are unchanged.
 
 <a id="v0-32-0"></a>
 
@@ -211,7 +193,7 @@ Added [Philosophical Reflections](./philosophy/index.md) as a fifth reading path
 
 ## v0.19.0 · 2026-11-10
 
-Published [needs and generative capability](./applications/needs-and-generative-capability.md) and [constraints, generation and human value](./framework/foundations/constraints-generation-and-human-value.md), both v0.2. One additional research item from this batch was returned to internal storage in v0.33.0. Updated [Freedom and Unconstrained Wandering to v0.2.1](./framework/foundations/freedom-and-future-options.md), including capability feedback and self-revision.
+Published [needs and generative capability](./applications/needs-and-generative-capability.md) and [constraints, generation and human value](./framework/foundations/constraints-generation-and-human-value.md), both v0.2. Updated [Freedom and Unconstrained Wandering to v0.2.1](./framework/foundations/freedom-and-future-options.md), including capability feedback and self-revision.
 
 <a id="v0-18-0"></a>
 
@@ -248,24 +230,6 @@ Published [From an Ethical Debate to a Map of Argumentative Disagreement: A Huma
 ## v0.15.3 · 2026-11-08
 
 Published the [Research Site Development Plan](./site-development-plan.md), covering terminology, concept links, alignment between the two language editions and ongoing checks. The plan is available in both languages, in the sidebar and from the About page.
-
-<a id="v0-15-2"></a>
-
-## v0.15.2 · 2026-11-08
-
-The research-process material associated with this release was returned to internal storage in v0.33.0.
-
-<a id="v0-15-1"></a>
-
-## v0.15.1 · 2026-11-08
-
-The research-process material associated with this release was returned to internal storage in v0.33.0.
-
-<a id="v0-15-0"></a>
-
-## v0.15.0 · 2026-11-08
-
-The research-process material associated with this release was returned to internal storage in v0.33.0.
 
 <a id="v0-14-0"></a>
 

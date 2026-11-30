@@ -80,4 +80,4 @@ Reusing familiar categories, supplying default evaluation criteria and losing th
 This case is adapted from a retrospective record of a conversation on 9–10 November 2026. The record was drafted by the AI that took part. Quoted passages are translated from excerpts in that record, some originally transcribed from speech and edited for readability. Conversation stages locate events; interface labels were not used to establish model identities or compare performance.
 
 - Simon, H. A. (1962). [*The Architecture of Complexity*](https://www.jstor.org/stable/985254). *Proceedings of the American Philosophical Society*, 106(6), 467–482.
-- Related cases: [From a Concrete Question to a Generative Mechanism](./from-question-to-mechanism.md) and [From an Ethical Debate to a Map of Argumentative Disagreement](./from-ethical-debate-to-argument-map.md).
+- Related case: [From an Ethical Debate to a Map of Argumentative Disagreement](./from-ethical-debate-to-argument-map.md).
