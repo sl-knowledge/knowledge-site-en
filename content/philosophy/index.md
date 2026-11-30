@@ -34,7 +34,18 @@ These essays preserve the philosophical questions and perspectives underlying th
 
 ## A complete model of human behaviour
 
-[Read the revised articles and chapter-by-chapter comparisons in Chinese](https://sl-knowledge.github.io/knowledge-site/philosophy/#human-behaviour-model).
+The revised articles and their chapter comparisons are available in Chinese.
+
+- [How Human Behaviour Is Generated — Overview](https://sl-knowledge.github.io/knowledge-site/philosophy/human-behaviour-overview)
+  - [Index to the Chapter Comparisons](https://sl-knowledge.github.io/knowledge-site/philosophy/human-behaviour-overview-prior-work)
+- [Frameworks — How Purposes Are Ordered](https://sl-knowledge.github.io/knowledge-site/philosophy/framework-ordering-purposes)
+  - [Frameworks — Comparison with Prior Work](https://sl-knowledge.github.io/knowledge-site/philosophy/framework-ordering-purposes-prior-work)
+- [Human Purposes — Types and How They Arise](https://sl-knowledge.github.io/knowledge-site/philosophy/human-purposes)
+  - [Human Purposes — Comparison with Prior Work](https://sl-knowledge.github.io/knowledge-site/philosophy/human-purposes-prior-work)
+- [Activity — How Purposes Become Actions](https://sl-knowledge.github.io/knowledge-site/philosophy/activity-and-purpose)
+  - [Activity — Comparison with Prior Work](https://sl-knowledge.github.io/knowledge-site/philosophy/activity-and-purpose-prior-work)
+- [Feedback, Emotion and Habit — How Behaviour Persists and Changes](https://sl-knowledge.github.io/knowledge-site/philosophy/feedback-emotion-and-habit)
+  - [Feedback, Emotion and Habit — Comparison with Prior Work](https://sl-knowledge.github.io/knowledge-site/philosophy/feedback-emotion-and-habit-prior-work)
 
 ## Related philosophical topics
 

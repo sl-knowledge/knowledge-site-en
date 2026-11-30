@@ -19,7 +19,7 @@ A site version records a batch of public content and reading-structure changes; 
 
 ## v0.48.0 · 2026-11-29
 
-Revised the five articles and four chapter-by-chapter comparisons in the [Chinese human behaviour series](https://sl-knowledge.github.io/knowledge-site/philosophy/#human-behaviour-model). The previous general comparison now links to the four chapter comparisons. The article on purposes includes a new appendix on testing predictions.
+Revised the five articles and four chapter-by-chapter comparisons in the [Chinese human behaviour series](https://sl-knowledge.github.io/knowledge-site/philosophy/#human-behaviour-model). The [previous general comparison](https://sl-knowledge.github.io/knowledge-site/philosophy/human-behaviour-overview-prior-work) now links to the four chapter comparisons. The article on purposes includes a new appendix on testing predictions.
 
 <a id="v0-47-0"></a>
 
