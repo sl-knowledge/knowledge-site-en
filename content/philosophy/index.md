@@ -2,16 +2,16 @@
 title: "Philosophical Reflections"
 description: "Reflections on the universe, structure formation, life, cognition and knowledge: the underlying questions that orient this research."
 author: "SL"
-version: "0.10"
+version: "0.11"
 created: "2026-11-10"
-updated: "2026-11-29"
+updated: "2026-12-04"
 published: "2026-11-10"
 publish: true
 kind: "category"
 lang: "en"
 language: "en"
 source: "philosophy/index.md"
-sourceUpdated: "2026-11-29"
+sourceUpdated: "2026-12-04"
 ---
 
 These essays preserve the philosophical questions and perspectives underlying the research: how structures emerge, how prior outcomes become conditions for later possibilities, and how inquiry participates in the world it studies.
@@ -36,8 +36,8 @@ These essays preserve the philosophical questions and perspectives underlying th
 
 - [How Human Behaviour Is Generated — Overview](./human-behaviour-overview.md) v0.4
   - [Index to the Chapter Comparisons](./human-behaviour-overview-prior-work.md) v0.2
-- [Frameworks — How Purposes Are Ordered](./framework-ordering-purposes.md) v0.4
-  - [Frameworks — Comparison with Prior Work](./framework-ordering-purposes-prior-work.md) v0.3
+- [Frameworks — How Purposes Are Ordered](./framework-ordering-purposes.md) v0.5
+  - [Frameworks — Comparison with Prior Work](./framework-ordering-purposes-prior-work.md) v0.4
 - [Human Purposes — Types and How They Arise](./human-purposes.md) v0.9
   - [Human Purposes — Comparison with Prior Work](./human-purposes-prior-work.md) v0.3
 - [Activity — How Purposes Take Shape in Behaviour](./activity-and-purpose.md) v0.7

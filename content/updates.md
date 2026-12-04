@@ -2,18 +2,24 @@
 title: "Site Update Log"
 description: "Records site versions, release dates, additions and important revisions, and their effect on reading and citation."
 author: SL
-version: "1.42.0"
+version: "1.43.0"
 created: "2026-11-02"
-updated: "2026-11-30"
+updated: "2026-12-04"
 published: "2026-11-02"
 publish: true
 kind: release
 lang: en
 source: updates.md
-sourceUpdated: "2026-11-30"
+sourceUpdated: "2026-12-04"
 ---
 
 A site version records a batch of public content and reading-structure changes; every article keeps its own version and update date.
+
+<a id="v0-51-0"></a>
+
+## v0.51.0 · 2026-12-04
+
+Updated [Frameworks — How Purposes Are Ordered](./philosophy/framework-ordering-purposes.md) to v0.5 and its [comparison with prior work](./philosophy/framework-ordering-purposes-prior-work.md) to v0.4. Section 4 now includes the checked sources on cognitive dissonance, two conjectures and the limits of the evidence. [Second-Order Reflection](./framework/methods/second-order-reflection.md) v0.6 and [Is Evidence Updating the Judgement or Defending the Original View?](./applications/investment-evidence-self-check.md) v0.3.2 add related comparisons.
 
 <a id="v0-50-0"></a>
 

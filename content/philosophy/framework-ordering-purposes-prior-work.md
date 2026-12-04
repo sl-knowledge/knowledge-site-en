@@ -1,23 +1,23 @@
 ---
 title: "Frameworks — Comparison with Prior Work"
-description: "A comparison with Taylor, Frankfurt, Weber and Hume."
+description: "A comparison with Taylor, Frankfurt, Weber, Hume and Festinger."
 author: "SL"
-version: "0.3"
+version: "0.4"
 created: "2026-11-29"
-updated: "2026-11-29"
+updated: "2026-12-04"
 published: "2026-11-29"
 publish: true
 kind: article
 lang: en
 language: en
 source: philosophy/framework-ordering-purposes-prior-work.md
-sourceUpdated: "2026-11-29"
+sourceUpdated: "2026-12-04"
 ---
 
-Date: 2026-11-29\
-Version: v0.3\
-Article: Part III, *Frameworks — How Purposes Are Ordered*, v0.4\
-Works compared: Charles Taylor’s *Sources of the Self*, Harry Frankfurt’s “Freedom of the Will and the Concept of a Person”, Max Weber’s *Economy and Society*, and David Hume’s *A Treatise of Human Nature*.
+Date: 2026-12-04\
+Version: v0.4\
+Article: Part III, *Frameworks — How Purposes Are Ordered*, v0.5\
+Works compared: Charles Taylor’s *Sources of the Self*, Harry Frankfurt’s “Freedom of the Will and the Concept of a Person”, Max Weber’s *Economy and Society*, David Hume’s *A Treatise of Human Nature*, and Leon Festinger’s *A Theory of Cognitive Dissonance*.
 
 ## 0. Selection of authors
 
@@ -25,6 +25,7 @@ Works compared: Charles Taylor’s *Sources of the Self*, Harry Frankfurt’s �
 |---|---|---|---|
 | Closest parallel | Closest starting point or method | Charles Taylor | Frameworks, strong evaluation, and how a life can draw closer to or farther from the good |
 | Further parallels | Closest on individual claims | Frankfurt and Weber | Second-order desires and volitions, and value-rational action |
+| Further parallel | How people change explanations in response to counterevidence | Leon Festinger | Cognitive dissonance and resistance to change |
 | Strongest challenge | Strongest opposing account | Hume | Reason alone cannot motivate action and serves the passions |
 | Contemporary scholar | Contemporary philosopher | Taylor, with Frankfurt as a further reference | As above |
 
@@ -42,6 +43,8 @@ Works compared: Charles Taylor’s *Sources of the Self*, Harry Frankfurt’s �
 | 8 | Second-order reflection treats frameworks as structures that formed under specific conditions. Understanding a framework and choosing one to act on are separate | Definition and position |
 | 9 | A sense of meaning arises when an activity connects to the highest purpose in the framework | Conjecture |
 | 10 | Shared frameworks form groups. Repeated cycles sustain the framework, and the group becomes an external framework | Conjecture |
+| 11 | Correction at group level in a closed framework may come mainly from exit, generational turnover and external pressures | Conjecture |
+| 12 | Larger commitments that are hard to reverse may make the core ordering harder to revise | Conjecture |
 
 ## 2. Comparison by claim
 
@@ -54,6 +57,7 @@ Works compared: Charles Taylor’s *Sources of the Self*, Harry Frankfurt’s �
 | 2, 4 | Weber | Value-rational action is guided by a belief in the value of the action itself, independently of its prospects of success. The four orientations are ideal types. Actual action seldom follows only one | Partial correspondence. The value of the action can help order purposes. A framework can influence several orientations | **Primary text checked.** *Economy and Society*, Chapter I, §2, pp. 24–26, Roth and Wittich translation |
 | 3 | Hume | Reason alone provides no motive to act. Causal reasoning can help a passion find its object and means | Partial correspondence. This can be compared with explanation in a framework. Whether ordering has motivational force is a question for this article | **Primary text checked.** *A Treatise of Human Nature*, Book II, Part III, Section III |
 | 3 | Hume | Calm desires and tendencies are passions, though they usually give rise to little noticeable feeling | **Analogy.** This article compares calm and violent passions with slow and fast variables. The rate of change is a dimension introduced here | **Primary text checked.** Same source |
+| 7, 12 | Festinger | Changing cognitions or adding compatible cognitions can alleviate dissonance. Its magnitude and resistance to change are distinct questions | Partial correspondence. The theory offers a comparison for preserving an ordering through a revised explanation. How commitment relates to revision of the core ordering is this article’s conjecture | **Primary text checked.** *A Theory of Cognitive Dissonance*, Chapter 1, pp. 16–22, 24–28 |
 | 9 | Taylor | People locate themselves in relation to what they understand as good and assess their lives in light of it | Partial correspondence. Taylor establishes a connection between goodness and meaning. The link between one activity and the framework’s highest purpose is this article’s conjecture | **Primary text checked.** *Sources of the Self*, Part I, Chapter 2, 1989 English edition |
 
 ## 3. Substantive differences
@@ -111,18 +115,26 @@ Works compared: Charles Taylor’s *Sources of the Self*, Harry Frankfurt’s �
 
 - Test whether delaying action gives an endorsed ordering more opportunity to participate.
 - Kerr (1975) on rewarding A while hoping for B. External frameworks and conflicts between internal and external frameworks could be explored in *Organisational Reward Systems*.
-- Festinger (1957) on cognitive dissonance. How a closed framework reinterprets outcomes that do not fit it.
+- Compare three responses to counterevidence of similar strength in closed frameworks. Do members stay, do explanations change, and is the core ordering revised?
 - The calling in Weber’s *The Protestant Ethic and the Spirit of Capitalism*. How a framework can make work an end in itself.
 - Berger and Luckmann (1966) on plausibility structures. How a group sustains a framework.
 
 ## Sources
 
+- **Primary text checked.** Festinger, L. (1957). [*A Theory of Cognitive Dissonance*, Chapter 1](https://doi.org/10.1515/9781503620766-002), pp. 16–22, 24–28. [Excerpts from the original](https://fromm-online.org/wp-content/uploads/excerpts/Festinger_L_1957_D-012-Ex.pdf#page=4).
+- **Primary text checked.** Festinger, L., Riecken, H. W., & Schachter, S. (1956). [*When Prophecy Fails*](https://www.projectavalon.net/lib/Leon%20Festinger%2C%20Henry%20W.%20Riecken%2C%20Stanley%20Schachter%20-%20When%20Prophecy%20Fails.pdf), Chapters VI–VII and the methodological appendix. University of Minnesota Press.
+- **Primary text checked.** Vaidis, D. C., et al. (2024). [*A Multilab Replication of the Induced-Compliance Paradigm of Cognitive Dissonance*](https://doi.org/10.1177/25152459231213375). *Advances in Methods and Practices in Psychological Science*, 7(1).
+- Kelly, T. (2026, published online in 2025). [*Debunking “When Prophecy Fails”*](https://doi.org/10.1002/jhbs.70043). *Journal of the History of the Behavioral Sciences*, 62(1), e70043.
+- Baggio, S., & Amouroux, R. (2026). [*When Criticism Fails: An Answer to Kelly (2026) on Debunking When Prophecy Fails*](https://doi.org/10.1002/jhbs.70076). *Journal of the History of the Behavioral Sciences*, 62(4), e70076.
+
 - **Primary text checked.** [Hume, *A Treatise of Human Nature*, Book II, Part III, Section III](https://davidhume.org/texts/t/2/3/3), critical edition at Hume Texts Online.
 - **Primary text checked.** [Frankfurt, “Freedom of the Will and the Concept of a Person” (1971), pp. 7–11](https://www.sci.brooklyn.cuny.edu/~schopra/Persons/Frankfurt.pdf), *The Journal of Philosophy* 68(1).
 - **Primary text checked.** [Taylor, *Sources of the Self* (1989), Part I, Chapters 1–2](https://djvu.online/file/d8qF6IihNxuai), Harvard University Press English edition.
 - **Primary text checked.** [Weber, *Economy and Society*, Chapter I, §2, pp. 24–26](https://cssplatformbytha.com/wp-content/uploads/2024/10/Max-Weber-Economy-and-Society_-An-Outline-of-Interpretive-Sociology-1978-University-of-California-Press.pdf), Roth and Wittich translation.
-- **Not verified.** Kerr (1975), Festinger (1957), Berger & Luckmann (1966), and the passages on the calling in Weber, for a later round of comparison.
+- **Not verified.** Kerr (1975), Berger & Luckmann (1966), and the passages on the calling in Weber, for a later round of comparison.
 
 ## Revision history
 
 - v0.3 (2026-11-29). Corrected the comparison with Frankfurt’s wanton, identified the Hume analogy and the limits of the Taylor comparison, and added Weber’s qualifications about ideal types.
+
+- v0.4 (2026-12-04). Added the partial correspondence with Festinger and its evidential limits, and added the two conjectures from Section 4 of the article.

@@ -2,19 +2,19 @@
 title: "Frameworks — How Purposes Are Ordered"
 description: "A framework determines the priority of several purposes and accounts for that ordering."
 author: "SL"
-version: "0.4"
+version: "0.5"
 created: "2026-11-29"
-updated: "2026-11-29"
+updated: "2026-12-04"
 published: "2026-11-29"
 publish: true
 kind: article
 lang: en
 language: en
 source: philosophy/framework-ordering-purposes.md
-sourceUpdated: "2026-11-29"
+sourceUpdated: "2026-12-04"
 ---
 
-Draft v0.4 · 2026-11-29
+v0.5 · 2026-12-04
 
 ---
 
@@ -88,6 +88,16 @@ A key property of a framework is whether experience can lead to its revision.
 
 Both are structures formed under particular conditions. Each has strengths and costs under those conditions.
 
+**Partial correspondence. Cognitive dissonance.** A closed framework can accommodate a discrepant outcome by changing its explanation while retaining its ordering. Festinger (1957, Chapter 1) proposed that conflicting cognitions create pressure to reduce dissonance. Changing related cognitions or adding compatible ones can alleviate it. He distinguished the magnitude of dissonance, which depends in part on the importance of the cognitions involved, from resistance to change, which can arise from the cost of changing existing behaviour. This article asks whether the framework that orders purposes has itself been revised after an explanation changes.
+
+**Conjecture. Selection within a group.** If holders rarely revise a closed framework in response to counterevidence, most correction at the group level may come from people leaving, the next generation declining to adopt it, or external pressures changing the conditions that sustain it. Who continues to follow the ordering and whether the ordering itself changes are separate observations.
+
+**Conjecture. Commitment and revision.** Given counterevidence of comparable strength, holders who have made larger commitments that are difficult to reverse may find it harder to revise the framework’s core ordering. Festinger’s distinction between the importance of cognitions and resistance to change suggests this conjecture. One test would compare people with different prior commitments and record separately whether they later change their explanations and their ordering.
+
+**A contested observational case.** *When Prophecy Fails* (Festinger, Riecken and Schachter, 1956) reports that, after an apocalyptic prediction failed, some core members attributed the absence of disaster to the group’s actions and became more active in spreading their message in the short term. The research team entered the group as participant observers. Its field study followed a single movement across two locations. Drawing on archives opened later, Kelly (2026) noted active outreach before the prediction failed and cases of members quickly abandoning their beliefs afterwards. On that basis, he challenged the book’s account of the broader pattern. Baggio and Amouroux (2026) disputed whether the archives establish intentional misrepresentation by the researchers. The case illustrates the problem of identifying explanations offered after the event. Its evidence is insufficient to establish that counterevidence strengthens the original belief.
+
+**Replication results.** Vaidis et al. (2024) used a writing task to revisit the induced-compliance paradigm across 39 laboratories. The preregistered primary analysis found no predicted difference in attitudes between the high- and low-choice groups writing counterattitudinal essays. Within the high-choice condition, attitudes did differ between those writing a counterattitudinal essay and those writing a neutral essay. The replication addressed the role of choice in this experiment. How groups respond to counterevidence outside the laboratory remains a separate question.
+
 **A level above the framework.** Second-order reflection treats frameworks, including one’s own, as structures formed under particular conditions. Other people’s frameworks can be examined as phenomena of the same kind as one’s own. The task of understanding a framework and the choice of which framework to act on remain distinct.
 
 Second-order reflection itself takes place within a framework. Viewing all frameworks as phenomena already places some considerations ahead of others. Neutrality belongs to the descriptive level. When choosing what to do, the agent still makes qualitative distinctions.
@@ -127,7 +137,7 @@ Taylor describes how people assess their lives in relation to what they understa
 
 - **Not verified.** The relative priority of values and choices in conflict (Schwartz, 1992).
 - **Not verified.** Organisations can reward behaviour that differs from what they expect (Kerr, 1975).
-- **Not verified.** Changing an explanation can ease cognitive dissonance when outcomes conflict with beliefs (Festinger, 1957).
+- See Section 4 for the comparison with Festinger’s (1957) account of cognitive dissonance. The theory, historical case and replication are listed in the references below.
 - **Not verified.** Groups and plausibility structures can sustain a worldview (Berger & Luckmann, 1966).
 - **Not verified.** The role of meaning in human motivation (Frankl, 1946).
 - **Primary text checked.** Reason and the motivation to act, including calm and violent passions. [Hume, *A Treatise of Human Nature*, Book II, Part III, Section III](https://davidhume.org/texts/t/2/3/3)
@@ -137,9 +147,21 @@ Taylor describes how people assess their lives in relation to what they understa
 
 ---
 
+## References
+
+- **Primary text checked.** Festinger, L. (1957). [*A Theory of Cognitive Dissonance*, Chapter 1](https://doi.org/10.1515/9781503620766-002), pp. 16–22, 24–28. [Excerpts from the original](https://fromm-online.org/wp-content/uploads/excerpts/Festinger_L_1957_D-012-Ex.pdf#page=4).
+- **Primary text checked.** Festinger, L., Riecken, H. W., & Schachter, S. (1956). [*When Prophecy Fails*](https://www.projectavalon.net/lib/Leon%20Festinger%2C%20Henry%20W.%20Riecken%2C%20Stanley%20Schachter%20-%20When%20Prophecy%20Fails.pdf), Chapters VI–VII and the methodological appendix. University of Minnesota Press.
+- **Primary text checked.** Vaidis, D. C., et al. (2024). [*A Multilab Replication of the Induced-Compliance Paradigm of Cognitive Dissonance*](https://doi.org/10.1177/25152459231213375). *Advances in Methods and Practices in Psychological Science*, 7(1).
+- Kelly, T. (2026, published online in 2025). [*Debunking “When Prophecy Fails”*](https://doi.org/10.1002/jhbs.70043). *Journal of the History of the Behavioral Sciences*, 62(1), e70043.
+- Baggio, S., & Amouroux, R. (2026). [*When Criticism Fails: An Answer to Kelly (2026) on Debunking When Prophecy Fails*](https://doi.org/10.1002/jhbs.70076). *Journal of the History of the Behavioral Sciences*, 62(4), e70076.
+
+---
+
 ## Revision history
 
 - v0.1 (2026-11-29). Initial draft.
 - v0.2 (2026-11-29). Standardised claim labels as definition, position, theorem, conjecture and analogy.
 - v0.3 (2026-11-29). Section 1 distinguished ordering from explanation, compared them with Hume, and linked holding a framework with Frankfurt’s idea of identification. Section 2 distinguished qualitative ordering from intensity and drew on Taylor. Section 4 located second-order reflection within a framework, Section 5 cited Taylor, and Section 8 added Hume, Frankfurt, Taylor and Weber.
 - v0.4 (2026-11-29). Clarified the limits of the Hume analogy and the Taylor comparison, corrected the account of Frankfurt, and revised the source labels.
+
+- v0.5 (2026-12-04). Checked Festinger’s first chapter, clarified the partial correspondence in Section 4, added the dispute over the case and the replication results, and stated two conjectures.

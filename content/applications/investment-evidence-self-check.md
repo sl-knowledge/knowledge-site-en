@@ -2,9 +2,9 @@
 title: "Is Evidence Updating the Judgement or Defending the Original View?"
 description: "A hypothesis dependency graph, twelve review questions and record templates for evidence location, timescales, conditional transmission, relevance review and mechanism reassessment. Research only; investment uses are not investment or trading advice."
 author: SL
-version: "0.3.1"
+version: "0.3.2"
 created: "2026-11-04"
-updated: "2026-11-08"
+updated: "2026-12-04"
 published: "2026-11-04"
 publish: true
 status: "Public research draft · hypothesis dependencies and evidence updating"
@@ -13,7 +13,7 @@ researchScope: investment
 lang: en
 language: en
 source: applications/investment-evidence-self-check.md
-sourceUpdated: "2026-11-08"
+sourceUpdated: "2026-12-04"
 tags:
   - theory-applications
   - investment-research
@@ -287,6 +287,8 @@ The studies below were selected through a targeted search, not an exhaustive sys
 | Evaluation versus updating | Schoar and Sun's (2024) randomised experiment found higher ratings for congenial advice, while participants overall still updated beliefs in the direction of the advice received.[5](#study-5) | A working paper; liking advice and updating beliefs need separate measurement. |
 
 Hart and colleagues cover multiple topics; the remaining studies primarily concern investment settings. Transfer to another field requires examining whether tasks, motivations, feedback and measurable outcomes are comparable. These studies support further examination of information selection, evaluation, updating and memory. They do not establish that rejecting any disagreement is confirmation bias, or that ownership must distort judgement.
+
+**One possible explanation.** [Festinger (1957), excerpts from *A Theory of Cognitive Dissonance*, Chapter 1](https://fromm-online.org/wp-content/uploads/excerpts/Festinger_L_1957_D-012-Ex.pdf#page=4), proposed that people facing conflicting cognitions may seek information that eases dissonance. This partly corresponds to checks 4, 7 and 9 in Section 2. When unfavourable information arrives, consult the evaluation criteria recorded beforehand. Compare how favourable and unfavourable evidence was assessed when it was comparable in quality and ability to distinguish competing claims. Then check whether the criteria or the deadline for checking the claim subsequently moved. Extending a deadline or retaining a judgement alone cannot establish that cognitive dissonance occurred.
 
 ### Comparison with this site's existing documents
 

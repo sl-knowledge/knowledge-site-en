@@ -2,16 +2,16 @@
 title: "Second-Order Reflection: Treating a Framework as a Phenotype"
 description: "Move from judging content to examining the framework of judgement, with two language examples that distinguish seeing, explaining, and testing the framework."
 author: "SL"
-version: "0.5"
+version: "0.6"
 created: "2026-11-27"
-updated: "2026-11-27"
+updated: "2026-12-04"
 published: "2026-11-27"
 publish: true
 kind: article
 lang: en
 language: en
 source: framework/methods/second-order-reflection.md
-sourceUpdated: "2026-11-27"
+sourceUpdated: "2026-12-04"
 ---
 
 [Read the companion commentary](./second-order-reflection-commentary-zh.md). The commentary follows the earlier v0.3 draft. Section 2 below contains the revised language examples.
@@ -135,6 +135,7 @@ I can prepare two passages that convey the same key steps and ask readers to rec
 | Kegan’s subject–object shift, Bateson’s levels of learning, and Argyris and Schön’s double-loop learning | They offer points of comparison for making familiar structures objects of attention, examining how frameworks change, and testing governing assumptions in action. |
 | The descriptive linguistics tradition associated with Boas and Sapir, Slobin’s (1987) [*Thinking for Speaking*](https://doi.org/10.3765/bls.v13i0.1826), and the Chinese University of Hong Kong’s [NV Atlas](https://nvatlas.tra.cuhk.edu.hk/about.html) | These provide ways of describing usage, examining how speakers organise experience, and comparing English nominalisations with Chinese verbal expressions in subtitles. The proposal in Section 2 that familiarity may influence how people judge clarity is this article’s hypothesis. |
 | [Lin (2003)](https://doi.org/10.1023/A:1023665301095), [Cheng and Sybesma (1999)](https://semantics.uchicago.edu/kennedy/classes/f11/na/docs/chengsybesma99.pdf), [Huang (1984)](https://ctjhuang.scholars.harvard.edu/sites/g/files/omnuum5106/files/ctjhuang/files/1984_empty_pronouns.pdf), and [Weir (2012)](https://biblio.ugent.be/publication/6858530) | These document, respectively, temporal reference in Mandarin, Mandarin nouns and classifiers, subject omission in Mandarin, and subject omission in particular registers of English. |
+| [Festinger (1957), excerpts from *A Theory of Cognitive Dissonance*, Chapter 1](https://fromm-online.org/wp-content/uploads/excerpts/Festinger_L_1957_D-012-Ex.pdf#page=4) | **Partial correspondence.** When important cognitions conflict, people may adopt explanations that reduce dissonance. This offers one possible mechanism for the conjecture in Section 5 about identity, long-standing commitments and the difficulty of self-examination. Whether a person can identify an omission and say what evidence would change their standard still needs to be observed under this article’s criteria. |
 | Hume on the distinction between facts and norms, and Weber’s *Science as a Vocation* | These offer comparisons for Section 4. After understanding where a position comes from and what follows from it, a choice still calls for a basis in values. |
 
 This article brings these ideas together by moving from seeing a framework of judgement to examining the conditions that shaped it, and then using specific cases to test where it works and where it falls short. The questions we put to others are also questions we can put to ourselves.
