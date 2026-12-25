@@ -982,10 +982,10 @@
       "section": "applications",
       "group": "mathematics",
       "role": "Research hypothesis and test design",
-      "bookReference": "Human behaviour model, information condensation and carriers",
+      "bookReference": "Human behaviour model",
       "readings": [
-        "philosophy/cosmic-awakening-03-from-stardust-to-thought",
-        "philosophy/activity-and-purpose"
+        "philosophy/activity-and-purpose",
+        "philosophy/human-purposes"
       ]
     }
   },

@@ -2,15 +2,15 @@
 title: "Theory Applications"
 description: "Enter through companies, economic circulation, learning, language, cooperation, control and personal choice, separating domain frameworks, methods, cases and hypotheses still to be tested."
 author: SL
-version: "0.8.5"
+version: "0.8.6"
 created: "2026-11-02"
-updated: "2026-11-28"
+updated: "2026-12-25"
 published: "2026-11-02"
 publish: true
 kind: category
 lang: en
 source: applications/index.md
-sourceUpdated: "2026-11-28"
+sourceUpdated: "2026-12-25"
 ---
 
 Here theory and research methods are placed into concrete domains. Each domain separates the framework, the research procedure and the cases; while reading, check which concepts are invoked, which domain assumptions are added, and which results are still to be verified.

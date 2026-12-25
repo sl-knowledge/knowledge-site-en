@@ -2,18 +2,24 @@
 title: "Site Update Log"
 description: "Records site versions, release dates, additions and important revisions, and their effect on reading and citation."
 author: SL
-version: "1.43.0"
+version: "1.44.0"
 created: "2026-11-02"
-updated: "2026-12-04"
+updated: "2026-12-25"
 published: "2026-11-02"
 publish: true
 kind: release
 lang: en
 source: updates.md
-sourceUpdated: "2026-12-04"
+sourceUpdated: "2026-12-25"
 ---
 
 A site version records a batch of public content and reading-structure changes; every article keeps its own version and update date.
+
+<a id="v0-53-0"></a>
+
+## v0.53.0 · 2026-12-25
+
+Revised [Why People Cannot Yet Understand AI-Written Proofs](./applications/understanding-ai-written-proofs.md) to v0.2 in both editions. The appendix now gives the full reading test protocol, with three rounds and five conjectures. Sections 2 to 5 are revised, and three places awaiting further theory are marked.
 
 <a id="v0-52-0"></a>
 

@@ -1,8 +1,8 @@
 ---
 title: "Why People Cannot Yet Understand AI-Written Proofs: Limits, Division into Concepts, and Understanding as a Group"
-description: "A machine check shows that a proof holds, not why it holds. Starting from human limits, this article discusses how the carrier of understanding shifts from one person to a group, and what the division into concepts contributes."
+description: "A machine check shows that a proof holds, not why it holds. Starting from human limits, this article discusses how a group can understand a proof together, and what the division into concepts contributes."
 author: "SL"
-version: "0.1"
+version: "0.2"
 created: "2026-12-25"
 updated: "2026-12-25"
 published: "2026-12-25"
@@ -46,15 +46,13 @@ Constraints determine the farthest point a reader can reach. Purposes determine 
 
 **Conjecture.** Reading such a proof line by line with understanding lies outside the feasible range of any one person.
 
-**Feedback.** A deepening of understanding is sparse, slow feedback, and has a weaker hold on behaviour (see Section 2 of [Feedback, Emotion and Habit](../philosophy/feedback-emotion-and-habit.md)).
+**Conjecture.** Readers stop mostly because they are stuck, or because they have reached the edge of what they can master. Stopping does not show that they do not want to understand.
 
-**Conjecture.** When readers get stuck, the feedback of having understood a little more breaks off, and reading stops. Stopping does not show that they do not want to understand.
+> **To be added.** How purposes and rewards affect reading, and what kinds of human limits there are.
 
-## 3. The carrier of understanding shifts from one person to a group
+## 3. From one person to a group
 
-*Cosmic Awakening* discusses the bottlenecks of carriers: “No person can read everything, so disciplines and scientific communities appear.” Each new carrier “does not eliminate the bottleneck; it moves it to the next tightest constraint” (see [Part 3](../philosophy/cosmic-awakening-03-from-stardust-to-thought.md)).
-
-**Inference.** A large proof is an instance of the same mechanism. Machine checking relaxes the constraint of verifying every step, and the tightest constraint moves to understanding. When the proof does not fit in one person, the carrier of understanding has to become a group.
+A proof that does not fit in one person has to be understood by a group together.
 
 **Definition.** *One person understands a part* when they can state its conclusion and the reasons for it, and know where the main line uses it.
 
@@ -77,14 +75,14 @@ In existing research, Habgood-Coote and Tanswell use the classification of finit
 
 ## 4. Division into concepts
 
-Condensation leaves relatively stable units called modules, and a concept is one such module (see Section 2 of [Cosmic Awakening, Part 1](../philosophy/cosmic-awakening-01-information-manifestation-and-condensation.md)). To divide a proof into concepts is to decide where to cut it and how the pieces connect afterwards.
+**Conjecture.** The difficulty people have with large AI-written proofs is related to two things: how the concepts are divided, and how they relate to one another.
 
-Given the definitions in Section 3, a good division meets two conditions.
+To divide a proof is to decide where to cut it and how the pieces connect afterwards. Given the definitions in Section 3, a good division meets two conditions.
 
 1. **Inside a part,** the concepts, the amount and the time required fall within one person's feasible range.
 2. **Between parts,** little has to be passed across, and the people on both sides understand it.
 
-**Analogy.** This resembles the modules and interfaces of the [Hierarchical Causal-Control Hypothesis](../framework/foundations/hierarchical-causal-control.md): parts combine when they are stable inside and clear at their interfaces.
+> **To be added.** What a concept is, how concepts form and are divided, and what kinds of relation hold between them.
 
 ### Counts for one proof
 
@@ -117,7 +115,7 @@ For a given reader, everything in the proof falls into one of three classes.
 | One step away | Open it, explain it, and add a small example |
 | Far away | Seal it, stating what it does and who vouches for it |
 
-If readers actually understand a little more after each passage, the feedback described in Section 2 is not interrupted for long.
+> **To be added.** How new and established concepts are combined, with examples from the history of mathematics.
 
 In existing research, several texts already set out the main line of this proof. Banks organises the whole in the language of lattices, derives several sections in full and outlines the three main theorems[^2]. Eto introduces the reorganised version to mathematicians outside number theory with illustrations[^3]. Zhou and colleagues treat understanding as compression for a particular reader[^4]. In the parts consulted, no comparison of the effects of different divisions was found.
 
@@ -134,13 +132,37 @@ In existing research, several texts already set out the main line of this proof.
 
 **Objection 2: readers merely trust the sealed parts.** This holds. Each sealed part therefore needs to state who vouches for it, and within the group it has to be open to someone else.
 
-## 7. Appendix: a proposed reading test
+## 7. How to test this
 
-The design below has not been carried out. It has two rounds. The first looks at one person, the second at a group.
+The test has three rounds. The first compares several ways of writing the same passage; the second opens a hard part according to the reader's speciality; in the third, each member of a group reads one part and the group then answers together. The first two look at one person, the third at a group. The full design is in the [appendix](#appendix) and has not been carried out.
 
-### Round 1: which way of writing lets which readers understand
+## 8. Sources and status
 
-**Materials.** One and the same passage: the step at which an upper and a lower bound are compared and the main terms cancel. The versions are of similar length, about two to four pages.
+- This article is an application of theory: it uses the philosophical theory on this site to interpret a present-day problem. Where a passage is marked “To be added”, the corresponding theory has not yet been published on this site.
+- The question and the claims come from SL's research. Claude assisted with the counts, the organisation and the wording. Claude is a model made by Anthropic and was also involved in the proof discussed here and in its reorganised version.
+- The counts in Section 4 were produced by scripts. The mathematical descriptions of the proof have not been checked by a number theorist.
+- The conjectures in Sections 2 to 5 have not been tested with human readers.
+- The description of the proof's status follows the notes of the reorganised version as of 25 November 2026.
+
+<a id="appendix"></a>
+
+## Appendix: reading test protocol
+
+The design below has not been carried out.
+
+### 1. Conjectures to be tested
+
+| Code | Conjecture | Round |
+| --- | --- | --- |
+| H1 Names | Readers get stuck mostly on names coined within the proof, rather than on missing knowledge of the fields involved | Round 1 |
+| H2 Old first, then new | A version using established concepts only lets readers state the main line better; a version that adds a few new concepts lets readers more often name a method they can take away | Round 1 |
+| H3 Opening by speciality | Readers understand more of a hard part when it is opened according to their speciality than when it is not | Round 2 |
+| H4 Understanding a little more | Whether a reader is willing to read the next passage depends on whether this one actually added to their understanding | Round 1 |
+| H5 Division by concept | A proof divided by concept lets a group understand it together better than one divided by file order | Round 3 |
+
+### 2. Materials
+
+**Round 1** uses the main inequality, the step at which an upper and a lower bound are compared and the main terms cancel. The same content appears in four versions:
 
 | Code | Version | Source |
 | --- | --- | --- |
@@ -149,42 +171,84 @@ The design below has not been carried out. It has two rounds. The first looks at
 | C | Established concepts plus a few new ones | The relevant passages in Sections 4 and 8 of Banks |
 | D | Illustrated account | The relevant passage in Eto |
 
-**Readers.** Analytic number theory, algebraic number theory, p-adic Hodge theory, and mathematicians outside number theory, with three or four people in each group.
+Before use, each source is checked to contain this passage, and the excerpts are kept to a similar length, about two to four pages each. Excerpts are used as they stand, with only page numbers added.
 
-**Procedure.**
+**Round 2** uses the part that handles congruences and denominators, which draws on five fields at once. The material has two layers: the first states the main line using established concepts only, and the second opens the hard points field by field. Both layers have to be written and checked by specialists.
 
-1. Five minutes before reading, readers state the fields they know and what they are reading for, and answer five short questions on established concepts.
-2. Each person reads two versions for twenty minutes each, in alternating order. Where they get stuck, they mark the sentence with one letter: **N** (an unfamiliar name), **K** (missing knowledge of a field) or **I** (cannot see how the step follows). When they stop, they record whether they were stuck or had read enough.
-3. For ten minutes after each version, they answer the questions below and say whether they would read the next passage.
-4. One week later, without the materials, they state the main line again.
+**Round 3** uses a longer stretch of the proof, cut in two ways: (a) by concept, and (b) by file order into pieces of similar length.
 
-**Scoring.** Following the proof-comprehension assessment model of Mejia-Ramos and colleagues[^5], five items are scored: stating the main line; saying why the main terms cancel; separating the results that come from elsewhere; naming a method that could be used elsewhere; and saying what else changes if one estimate is weakened. Two people score independently without knowing which version was read. A reader's own sense of having understood is not scored.
+### 3. Readers
 
-### Round 2: which division lets a group understand
+| Group | Field | Takes part in |
+| --- | --- | --- |
+| 1 | Analytic number theory | Round 1 (H1, H2, H4) |
+| 2 | Algebraic number theory (Galois representations, Selmer groups) | Round 2 (H3) |
+| 3 | p-adic Hodge theory | Round 2 (H3) |
+| 4 | Mathematicians outside number theory | Round 1 (H1, H2) |
 
-1. Take a longer stretch of the proof and cut it in two ways: (a) by concept, and (b) by file order into pieces of similar length.
-2. Form groups of three or four people with different specialities. Each person reads one part.
-3. Each person first answers questions on their own part. The whole group then answers two kinds of question: how adjacent parts connect, and which parts change when a condition changes.
-4. Record three numbers: the share of parts understood by someone, the share of interfaces that someone can connect, and the share of changed-condition questions answered correctly.
+The test starts with a pilot of three or four people per group, twelve to sixteen in all. Each group in Round 3 consists of three or four people with different specialities. Graduate students and faculty can both take part; each person's field and seniority are recorded.
 
-### Predictions written in advance
+### 4. Round 1: which way of writing lets which readers understand
 
-| Prediction | Counts as wrong if |
-| --- | --- |
-| More than half of the marks are N | Fewer than 30% are |
-| Readers of B state the main line more completely than readers of A | There is no difference, or the reverse |
-| Readers of C name a method they can take away more often than readers of B | There is no difference, or the reverse |
-| Groups given the division by concept score higher on all three numbers than groups given file order | There is no difference on any of the three, or the reverse |
+1. **Before reading, five minutes.** Readers state the fields they know and what they are reading for, and answer five short questions on the established concepts used in the main line, such as Gram determinants, the product formula and Hadamard's inequality.
+2. **Reading, twenty minutes per version.** Each person reads two versions, for example B and C, or A and D, in alternating order. Where they get stuck, they mark the sentence with one letter: **N** (an unfamiliar name), **K** (missing knowledge of a field) or **I** (cannot see how the step follows). When they stop, they record whether they were stuck or had read enough.
+3. **After reading, ten minutes per version.** They answer the questions in part 5, then say whether they would read the next passage and give one sentence of reason.
+4. **One week later, ten minutes.** Without the materials, they state the main line again.
 
-With few participants, only the direction is read and no statistical conclusion is drawn. Anyone who has already read an account of the proof is recorded beforehand. The test is best run and scored by people unconnected with Anthropic, for the reason given in the next section.
+The whole takes about seventy-five minutes. Paper or an annotatable PDF is used, and the original marks and answers are kept.
 
-## 8. Sources and status
+### 5. What counts as understanding
 
-- This article is an application of theory: it uses the philosophical theory on this site to interpret a present-day problem.
-- The question and the claims come from SL's research. Claude assisted with the counts, the organisation and the wording. Claude is a model made by Anthropic and was also involved in the proof discussed here and in its reorganised version.
-- The counts in Section 4 were produced by scripts. The mathematical descriptions of the proof have not been checked by a number theorist.
-- The conjectures in Sections 2, 3 and 5 have not been tested with human readers.
-- The description of the proof's status follows the notes of the reorganised version as of 25 November 2026.
+Scoring follows the proof-comprehension assessment model of Mejia-Ramos and colleagues[^5], written for this passage as five items:
+
+| Item | Question | Score |
+| --- | --- | --- |
+| Main line | State the steps in one's own words, checked against a five-step list prepared in advance | 0–5 |
+| Reasons | Why the main terms cancel; why the independent short vectors must number at least half the dimension | 0–2 each |
+| Structure | Which parts are results taken from elsewhere (Theorems A, B and C), and which step this passage carries out itself | 0–2 |
+| Take-away | Whether there is a method usable on a problem of one's own, and which | 1 if named and correctly described |
+| Variation | What changes in the conclusion if one estimate is weaker by a logarithmic factor | 0–2 |
+
+Two people score independently without knowing which version was read, and their rate of agreement is reported. A reader's own sense of having understood is not scored: research has found that a feeling of sudden insight can make unrelated claims seem truer[^6].
+
+### 6. Round 2: opening a hard part by speciality
+
+1. All readers first read the same first layer.
+2. Each group is split in half. One half opens the second layer that matches their speciality; the other half opens one that does not.
+3. Marks, questions and scoring follow Round 1. The two halves are compared on their second-layer scores.
+
+### 7. Round 3: which division lets a group understand
+
+1. Some groups read division (a), others division (b). Within a group, each person reads one part.
+2. Each person first answers questions on their own part.
+3. The whole group then answers two kinds of question: how adjacent parts connect, and which parts change when a condition changes.
+4. Three numbers are recorded: the share of parts understood by someone, the share of interfaces that someone can connect, and the share of changed-condition questions answered correctly.
+
+### 8. Predictions written in advance
+
+| Conjecture | Prediction | Counts as wrong if |
+| --- | --- | --- |
+| H1 | More than half of the marks are N, and most of these fall on names coined within the proof | Fewer than 30% are N, or most fall on standard terms |
+| H2 | Readers of B score higher on the main line than readers of A or of C | There is no difference, or the reverse |
+| H2 | Readers of C name a method they can take away more often than readers of B | There is no difference, or the reverse |
+| H3 | The half whose layer matches their speciality scores higher on the second layer | There is no difference, or the reverse |
+| H4 | Readers with higher scores after reading are more willing to read the next passage | The two are unrelated, or the reverse |
+| H5 | Groups given the division by concept score higher on all three numbers than groups given file order | There is no difference on any of the three, or the reverse |
+
+With few participants, only the direction is read and no statistical conclusion is drawn. If the direction agrees with the predictions, the scale is increased.
+
+### 9. Conditions for carrying it out
+
+- **Running and scoring:** best done by people unconnected with Anthropic, for the reason given in Section 8.
+- **Informed consent:** the content, the time required and the anonymisation are explained beforehand, and participants may withdraw at any time.
+- **Authors of the materials:** text by Banks, Eto and others is used with attribution and under each source's licence.
+- **Prior exposure:** having read any one account affects the reading of another, so it is recorded before reading.
+
+### 10. Limits
+
+- Rounds 1 and 2 each test one passage; the results need not carry over to the whole proof.
+- Readers willing to give more than an hour are already interested in the subject, so they are not fully representative.
+- The scoring model was designed for undergraduate mathematics; whether it suits research-level proofs has not been tested.
 
 [^1]: Habgood-Coote, J., & Tanswell, F. S. (2023). [Group Knowledge and Mathematical Collaboration: A Philosophical Examination of the Classification of Finite Simple Groups](https://doi.org/10.1017/epi.2021.26). *Episteme*, 20(2), 281–307.
 
@@ -195,3 +259,5 @@ With few participants, only the direction is read and no statistical conclusion 
 [^4]: Zhou, Z., Terzopoulos, D., & Wu, Y. N. (2026). [Compressing Lean Proofs into Faithful and Concise Human Mathematical Language: A Case Study on the Riemann Hypothesis](https://arxiv.org/abs/2612.13303). arXiv:2612.13303.
 
 [^5]: Mejia-Ramos, J. P., Fuller, E., Weber, K., Rhoads, K., & Samkoff, A. (2012). [An assessment model for proof comprehension in undergraduate mathematics](https://doi.org/10.1007/s10649-011-9349-7). *Educational Studies in Mathematics*, 79, 3–18.
+
+[^6]: Laukkonen, R. E., Kaveladze, B. T., Tangen, J. M., & Schooler, J. W. (2020). [The dark side of Eureka: Artificially induced Aha moments make facts feel true](https://doi.org/10.1016/j.cognition.2019.104122). *Cognition*, 196, 104122.

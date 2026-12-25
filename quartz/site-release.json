@@ -1,6 +1,6 @@
 {
-  "version": "0.52.0",
+  "version": "0.53.0",
   "date": "2026-12-25",
-  "title": "New article on understanding AI-written proofs",
-  "summary": "Starting from human limits, discusses how a group can understand a large proof together, with a proposed reading test that has not been carried out."
+  "title": "Revised “Why People Cannot Yet Understand AI-Written Proofs”",
+  "summary": "The appendix now gives the full reading test protocol, and passages awaiting further theory are marked."
 }
