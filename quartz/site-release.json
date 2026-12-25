@@ -1,6 +1,6 @@
 {
-  "version": "0.51.0",
-  "date": "2026-12-04",
-  "title": "Revisions to frameworks, second-order reflection and evidence updating",
-  "summary": "Revised three articles and the frameworks comparison, adding sources on cognitive dissonance and clarifying the limits of the evidence."
+  "version": "0.52.0",
+  "date": "2026-12-25",
+  "title": "New article on understanding AI-written proofs",
+  "summary": "Starting from human limits, discusses how a group can understand a large proof together, with a proposed reading test that has not been carried out."
 }

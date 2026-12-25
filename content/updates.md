@@ -15,6 +15,12 @@ sourceUpdated: "2026-12-04"
 
 A site version records a batch of public content and reading-structure changes; every article keeps its own version and update date.
 
+<a id="v0-52-0"></a>
+
+## v0.52.0 · 2026-12-25
+
+Published [Why People Cannot Yet Understand AI-Written Proofs](./applications/understanding-ai-written-proofs.md) v0.1 in both editions. The article separates knowing that a proof holds from knowing why it holds, discusses how the carrier of understanding shifts from one person to a group, and includes a proposed reading test that has not been carried out.
+
 <a id="v0-51-0"></a>
 
 ## v0.51.0 · 2026-12-04

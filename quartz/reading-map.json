@@ -187,6 +187,13 @@
           ]
         },
         {
+          "id": "mathematics",
+          "title": "Mathematics and understanding",
+          "slugs": [
+            "applications/understanding-ai-written-proofs"
+          ]
+        },
+        {
           "id": "language",
           "title": "Language and writing systems",
           "slugs": [
@@ -970,6 +977,16 @@
         "philosophy/cosmic-awakening",
         "philosophy/cosmic-awakening-04-becoming-the-part-that-can-protect"
       ]
+    },
+    "applications/understanding-ai-written-proofs": {
+      "section": "applications",
+      "group": "mathematics",
+      "role": "Research hypothesis and test design",
+      "bookReference": "Human behaviour model, information condensation and carriers",
+      "readings": [
+        "philosophy/cosmic-awakening-03-from-stardust-to-thought",
+        "philosophy/activity-and-purpose"
+      ]
     }
   },
   "titles": {
@@ -1042,7 +1059,8 @@
     "philosophy/cosmic-awakening-02-endless-spiral": "Cosmic Awakening II: The Endless Spiral",
     "philosophy/cosmic-awakening-03-from-stardust-to-thought": "Cosmic Awakening III: From Stardust to Thought",
     "philosophy/cosmic-awakening-04-becoming-the-part-that-can-protect": "Cosmic Awakening IV: Becoming the Part Capable of Protection",
-    "philosophy/cosmic-awakening-guide-earlier-paths": "Cosmic Awakening Guide: Paths Taken by Earlier Thinkers"
+    "philosophy/cosmic-awakening-guide-earlier-paths": "Cosmic Awakening Guide: Paths Taken by Earlier Thinkers",
+    "applications/understanding-ai-written-proofs": "Why People Cannot Yet Understand AI-Written Proofs"
   },
   "labels": {
     "framework/book/constraints-and-future-options": "Part one | Reality and dynamic systems",

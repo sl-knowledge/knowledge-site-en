@@ -49,6 +49,12 @@ Some articles are related topics or working hypotheses. Being placed in the same
 
 Design a representation in the learner’s edition, or use the activities and assessment in the teacher’s edition.
 
+<a id="mathematics"></a>
+
+## Mathematics and understanding
+
+- [Why People Cannot Yet Understand AI-Written Proofs: Limits, Division into Concepts, and Understanding as a Group](./understanding-ai-written-proofs.md): research hypothesis: starting from human limits, discusses how a group can understand a large proof together, with a reading test that has not been carried out.
+
 <a id="language"></a>
 
 ## Language and writing systems
